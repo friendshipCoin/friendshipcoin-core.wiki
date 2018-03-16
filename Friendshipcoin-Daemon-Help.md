@@ -11,6 +11,7 @@ _For help running any command use_ `friendshipcoind help <command>` _which gives
 
 `friendshipcoind getaddressesbyaccount name` when you forget it.
 
+**Not documented in help but a good idea:**
 `friendshipcoind encryptwallet passphrase` encrypts wallet and stops the daemon. Restart daemon and unlock with:
 
 `friendshipcoind walletpassphrase passphrase timeout` In seconds (60, 120, 99999). 0 for indefinite. 
