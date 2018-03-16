@@ -3,7 +3,9 @@ Open a console in Linux or Command Prompt in Windows (Win + r opens Run dialog, 
 
 `friendshipcoind` Linux or `friendshipcoind.exe` in Windows to launch the daemon.
 
-Leave the daemon running and open a new console tab in Linux or command window in Windows then:
+Leave the daemon running and open a new console tab in Linux or command window in Windows (navigate back to the friendshipcoind.exe directory):
+
+_For help running any command use_ `friendshipcoind help <command>` _which gives verbose information._
 
 `friendshipcoind getnewaddress name` generates a new address and give it a name.
 
