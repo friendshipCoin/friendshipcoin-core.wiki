@@ -25,11 +25,11 @@ Try your new user with `su - username` and use a command like `sudo ls -la /root
 
 `cd dist`
 
-`sudo chmod +x dependencies.sh && sudo ./dependencies.sh`
+`chmod +x dependencies.sh && sudo ./dependencies.sh`
 
 `sudo cp -a friendshipcoind /usr/local/bin/`
 
-`sudo chmod 755 /usr/local/bin/friendshipcoind`
+`chmod 755 /usr/local/bin/friendshipcoind`
 
 Optionally you can compile friendshipcoind which requires 4gb of memory on your vps:
 
