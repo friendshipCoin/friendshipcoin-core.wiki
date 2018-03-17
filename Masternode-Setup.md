@@ -9,7 +9,7 @@ _It is generally advised or required to change the root password on your new vps
 Create a new user account:  
 `# adduser username`
 
-[Imgur](https://i.imgur.com/GAS1aMu.png)
+[[https://i.imgur.com/GAS1aMu.png]]
 
 
 ## Download:
