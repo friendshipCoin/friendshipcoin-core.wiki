@@ -27,7 +27,7 @@ Try your new user with `su - username` and use a command like `sudo ls -la /root
 
 `sudo chmod +x dependencies.sh && sudo ./dependencies.sh`
 
-`sudo cp -a friendshipcoind /usr/local/bin/.`
+`sudo cp -a friendshipcoind /usr/local/bin/`
 
 `sudo chmod 755 /usr/local/bin/friendshipcoind`
 
