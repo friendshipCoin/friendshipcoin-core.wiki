@@ -30,3 +30,13 @@ Try your new user with `su - username` and use a command like `sudo ls -la /root
 `sudo cp -a friendshipcoind /usr/local/bin/.`
 
 `sudo chmod 755 /usr/local/bin/friendshipcoind`
+
+You can choose to compile friendshipcoind which requires 4gb of memory on your vps:
+
+`curl https://raw.githubusercontent.com/friendshipCoin/friendshipcoin-core/master/install.sh | sudo bash`
+
+## Run friendshipcoind
+
+`friendshipcoind`
+
+
