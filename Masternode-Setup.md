@@ -11,6 +11,12 @@ Create a new user account:
 
 [[https://i.imgur.com/GAS1aMu.png]]
 
+Add your new user to sudo:
+
+`usermod -aG sudo username`
+
+Try your new user with `su - username` and use a command like `sudo ls -la /root` then enter your password for the first use of sudo.
+
 
 ## Download:
 `wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.0.9/friendshipcoin-0.0.9-linux.tar.gz`
