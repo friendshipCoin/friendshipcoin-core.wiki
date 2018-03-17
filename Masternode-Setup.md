@@ -39,4 +39,33 @@ Optionally you can compile friendshipcoind which requires 4gb of memory on your 
 
 `friendshipcoind`
 
+Generate address to receive masternode collateral
+
+`friendshipcoind getaccountaddress 0`
+
+Send masternode collateral to the resulting address (14466 FSC plus tx fees)
+
+Generate masternode private key and save the output
+
+`friendshipcoind masternode genkey`
+
+## Edit friendshipcoin.conf with your masternode information
+
+`# add these lines:`   
+`masternode=1`   
+`masternodeprivkey=<your masternode private key>`
+
+## Create masternode.conf in the same directory as friendshipcoin.conf (default: /home/user/.friendshipcoin)
+
+`# use this format:`  
+`<masternode alias> <masternode IP:masternode port> <masternode private key> <masternode transaction> <MN transaction index>`
+
+It should all be one line, and masternode alias can be whatever you want.
+
+## Restart the daemon
+
+`friendshipcoind stop`  
+`friendshipcoind`
+
+
 
