@@ -67,5 +67,7 @@ It should all be one line, and masternode alias can be whatever you want.
 `friendshipcoind stop`  
 `friendshipcoind`
 
+## Logging out
 
+To finalize the setup, `logout` of your new user which will drop you back to `root`. Logout again to end the session. On your next login, use your new user and password.
 
