@@ -62,7 +62,7 @@ Here is an example:
 
 ## Edit friendshipcoin.conf with your masternode information
 ```
-nano ./friendshipcoin/friendshipcoin.conf
+nano /.friendshipcoin/friendshipcoin.conf
 # add these lines:  
 masternode=1
 masternodeprivkey=<your masternode private key>
@@ -70,7 +70,7 @@ masternodeprivkey=<your masternode private key>
 
 ## Create masternode.conf in the same directory as friendshipcoin.conf (default: /home/user/.friendshipcoin)
 ```
-nano ./friendshipcoin/masternode.conf
+nano /.friendshipcoin/masternode.conf
 # use this format:  
 <masternode alias> <masternode IP:masternode port> <masternode private key> <masternode transaction> <MN transaction
 index>
