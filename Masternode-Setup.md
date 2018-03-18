@@ -25,7 +25,7 @@ chmod +x dependencies.sh && sudo ./dependencies.sh
 
 sudo cp -a friendshipcoind /usr/local/bin/
 
-chmod 755 /usr/local/bin/friendshipcoind
+sudo chmod 755 /usr/local/bin/friendshipcoind
 ```
 
 ## Run friendshipcoind
