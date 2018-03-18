@@ -74,7 +74,7 @@ masternode=1
 masternodeprivkey=<your masternode private key>
 ```
 
-## Create masternode.conf in the same directory as friendshipcoin.conf (default: /home/user/.friendshipcoin)
+## Create masternode.conf in the same directory as friendshipcoin.conf (default: /home/user/.friendshipcoin), needed for hot/cold wallet:
 ```
 nano /.friendshipcoin/masternode.conf
 # use this format:  
