@@ -30,7 +30,9 @@ sudo chmod 755 /usr/local/bin/friendshipcoind
 
 ## Run friendshipcoind
 
-```friendshipcoind```
+```
+friendshipcoind
+```
 
 You should see 'FriendshipCoin server started', now press enter to return to the shell.
 
