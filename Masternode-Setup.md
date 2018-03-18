@@ -19,17 +19,19 @@ Try your new user with `su - username` and use a command like `sudo ls -la /root
 
 
 ## Download:
-`wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.0.9/friendshipcoin-0.0.9-linux.tar.gz`
+```
+wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.0.9/friendshipcoin-0.0.9-linux.tar.gz
 
-`tar -zxvf friendshipcoin-0.0.9-linux.tar.gz`
+tar -zxvf friendshipcoin-0.0.9-linux.tar.gz
 
-`cd dist`
+cd dist
 
-`chmod +x dependencies.sh && sudo ./dependencies.sh`
+chmod +x dependencies.sh && sudo ./dependencies.sh
 
-`sudo cp -a friendshipcoind /usr/local/bin/`
+sudo cp -a friendshipcoind /usr/local/bin/
 
-`chmod 755 /usr/local/bin/friendshipcoind`
+chmod 755 /usr/local/bin/friendshipcoind
+```
 
 Optionally you can compile friendshipcoind which requires 4gb of memory on your vps:
 
@@ -58,19 +60,23 @@ Here is an example (thank you Lobin):
 `{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0"}`
 
 ## Edit friendshipcoin.conf with your masternode information
-
-`# add these lines:`   
-`masternode=1`   
-`masternodeprivkey=<your masternode private key>`
+```
+# add these lines:  
+masternode=1
+masternodeprivkey=<your masternode private key>
+```
 
 ## Create masternode.conf in the same directory as friendshipcoin.conf (default: /home/user/.friendshipcoin)
-
-`# use this format:`  
-`<masternode alias> <masternode IP:masternode port> <masternode private key> <masternode transaction> <MN transaction index>`
+```
+# use this format:  
+<masternode alias> <masternode IP:masternode port> <masternode private key> <masternode transaction> <MN transaction
+index>
+```
 
 Example:
-
-`MN01 54.134.163.173:58008 88kPFWmNAdNTcXuHRRWDCUXGEnQkwZvddsrDAANWtz662nCAotr 60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8 0`
+```
+MN01 54.134.163.173:58008 88kPFWmNAdNTcXuHRRWDCUXGEnQkwZvddsrDAANWtz662nCAotr 60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8 0
+```
 
 It should all be one line, and masternode alias can be whatever you want.
 
