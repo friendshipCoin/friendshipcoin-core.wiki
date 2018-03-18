@@ -56,7 +56,7 @@ Get masternode transaction and index and save the output
 
 `friendshipcoind masternode outputs`
 
-Here is an example (thank you Lobin):
+Here is an example:
 
 `{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0"}`
 
@@ -93,3 +93,4 @@ friendshipcoind
 
 To finalize the setup, `logout` of your new user which will drop you back to `root`. Logout again to end the session. On your next login, use your new user and password.
 
+Thanks to david987 and Lobin!
