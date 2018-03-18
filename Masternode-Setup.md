@@ -28,11 +28,6 @@ sudo cp -a friendshipcoind /usr/local/bin/
 chmod 755 /usr/local/bin/friendshipcoind
 ```
 
-Optionally you can compile friendshipcoind which requires 4gb of memory on your vps:
-```
-curl https://raw.githubusercontent.com/friendshipCoin/friendshipcoin-core/master/install.sh | sudo bash
-```
-
 ## Run friendshipcoind
 
 `friendshipcoind`
