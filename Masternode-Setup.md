@@ -91,6 +91,7 @@ It should all be one line, and masternode alias can be whatever you want.
 
 ## Restart the daemon
 ```
+friendshipcoind
 friendshipcoind masternode start
 ```
 
