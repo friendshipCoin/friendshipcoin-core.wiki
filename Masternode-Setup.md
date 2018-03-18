@@ -47,6 +47,7 @@ Send masternode collateral to the resulting address (exactly 14466 FSC)
 ```
 friendshipcoind sendtoaddress address amount
 ```
+After 15 confirmations,
 
 Generate masternode private key and save the output
 
@@ -59,6 +60,11 @@ Get masternode transaction and index and save the output
 Here is an example:
 
 `{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0"}`
+
+## Stop friendshipcoind
+```
+friendshipcoind stop
+```
 
 ## Edit friendshipcoin.conf with your masternode information
 ```
@@ -85,8 +91,7 @@ It should all be one line, and masternode alias can be whatever you want.
 
 ## Restart the daemon
 ```
-friendshipcoind stop
-friendshipcoind
+friendshipcoind masternode start
 ```
 
 ## Logging out
