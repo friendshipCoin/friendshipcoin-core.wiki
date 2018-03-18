@@ -1,6 +1,6 @@
 # Setting up a FriendshipCoin Masternode on Ubuntu 16.04
 
-Depending on your preferences this guide will show you how to set up a masternode with a non-root user account.
+This guide will walk you through setting up a Friendship Coin masternode with a non-root user account.
 
 ## Login to your VPS as `root`
 
@@ -9,7 +9,7 @@ _It is generally advised or required to change the root password on your new vps
 Create a new user account:  
 ```
 adduser masternode
-->input password
+# input password
 gpasswd -a masternode sudo
 su - masternode
 ```
@@ -32,20 +32,20 @@ chmod 755 /usr/local/bin/friendshipcoind
 
 `friendshipcoind`
 
-Check for peers with:
+Wait for your wallet to sync with latest block on explorer: 
 
 ```
-friendshipcoind getpeerinfo
+friendshipcoind getinfo
 ```
-The port is 58008 in case you need to bind it, which varies by vps provider.
+"blocks" line should match latest block on https://explore.friendshipcoin.com
 
-## Generate address to receive masternode collateral
+## Generate address for the masternode
 
 `friendshipcoind getaccountaddress 0`
 
 Send masternode collateral to the resulting address (exactly 14466 FSC)
 ```
-friendshipcoind sendtoaddress address amount
+friendshipcoind sendtoaddress ADDRESS 14466
 ```
 After 15 confirmations,
 
@@ -68,15 +68,17 @@ friendshipcoind stop
 
 ## Edit friendshipcoin.conf with your masternode information
 ```
-nano /.friendshipcoin/friendshipcoin.conf
+cd ~
+nano .friendshipcoin/friendshipcoin.conf
 # add these lines:  
 masternode=1
 masternodeprivkey=<your masternode private key>
+# save (ctrl + o) and exit (ctrl + x)
 ```
 
-## Create masternode.conf in the same directory as friendshipcoin.conf (default: /home/user/.friendshipcoin), needed for hot/cold wallet:
+## In the same directory create masternode.conf, needed for hot/cold wallet:
 ```
-nano /.friendshipcoin/masternode.conf
+nano masternode.conf
 # use this format:  
 <masternode alias> <masternode IP:masternode port> <masternode private key> <masternode transaction> <MN transaction
 index>
@@ -94,9 +96,11 @@ It should all be one line, and masternode alias can be whatever you want.
 friendshipcoind
 friendshipcoind masternode start
 ```
+## Verify the masternode is enabled
+```
+friendshipcoind masternode status
+```
+Status line should read 1.
 
-## Logging out
-
-To finalize the setup, `logout` of your new user which will drop you back to `root`. Logout again to end the session. On your next login, use your new user and password.
 
 Thanks to david987 and Lobin!
