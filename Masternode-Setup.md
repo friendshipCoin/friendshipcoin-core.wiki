@@ -13,7 +13,7 @@ adduser masternode
 gpasswd -a masternode sudo
 su - masternode
 ```
-## Download:
+## Download and configure
 ```
 wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.0.9/friendshipcoin-0.0.9-linux.tar.gz
 
@@ -31,6 +31,8 @@ sudo chmod 755 /usr/local/bin/friendshipcoind
 ## Run friendshipcoind
 
 `friendshipcoind`
+
+You should see 'FriendshipCoin server started', now press enter to return to the shell.
 
 Wait for your wallet to sync with latest block on explorer: 
 
