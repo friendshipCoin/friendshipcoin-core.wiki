@@ -49,6 +49,14 @@ Generate masternode private key and save the output
 
 `friendshipcoind masternode genkey`
 
+Get masternode transaction and index and save the output
+
+`friendshipcoind masternode outputs`
+
+Here is an example (thank you Lobin):
+
+`{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0"}`
+
 ## Edit friendshipcoin.conf with your masternode information
 
 `# add these lines:`   
@@ -59,6 +67,10 @@ Generate masternode private key and save the output
 
 `# use this format:`  
 `<masternode alias> <masternode IP:masternode port> <masternode private key> <masternode transaction> <MN transaction index>`
+
+Example:
+
+`MN01 54.134.163.173:58008 88kPFWmNAdNTcXuHRRWDCUXGEnQkwZvddsrDAANWtz662nCAotr 60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8 0`
 
 It should all be one line, and masternode alias can be whatever you want.
 
