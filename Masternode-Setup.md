@@ -30,7 +30,7 @@ sudo chmod 755 /usr/local/bin/friendshipcoind
 
 ## Run friendshipcoind
 
-`friendshipcoind`
+```friendshipcoind```
 
 You should see 'FriendshipCoin server started', now press enter to return to the shell.
 
@@ -43,7 +43,7 @@ friendshipcoind getinfo
 
 ## Generate address for the masternode
 
-`friendshipcoind getaccountaddress 0`
+```friendshipcoind getaccountaddress 0```
 
 Send masternode collateral to the resulting address (exactly 14466 FSC)
 ```
@@ -51,15 +51,15 @@ friendshipcoind sendtoaddress ADDRESS 14466
 ```
 Wait for 1 confirmation, generate masternode private key and save the output
 
-`friendshipcoind masternode genkey`
+```friendshipcoind masternode genkey```
 
 Get masternode transaction and index and save the output
 
-`friendshipcoind masternode outputs`
+```friendshipcoind masternode outputs```
 
 Here is an example:
 
-`{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0"}`
+```{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0"}```
 
 ## Stop friendshipcoind
 ```
