@@ -41,8 +41,6 @@ Wait for your wallet to sync with latest block on explorer:
 
 Send masternode collateral to the resulting address (exactly 14466 FSC)
 
-```friendshipcoind sendtoaddress ADDRESS 14466```
-
 Wait for 1 confirmation, generate masternode private key and save the output
 
 ```friendshipcoind masternode genkey```
