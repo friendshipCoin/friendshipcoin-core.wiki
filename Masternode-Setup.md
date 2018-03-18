@@ -34,14 +34,22 @@ chmod 755 /usr/local/bin/friendshipcoind
 ```
 
 Optionally you can compile friendshipcoind which requires 4gb of memory on your vps:
-
-`curl https://raw.githubusercontent.com/friendshipCoin/friendshipcoin-core/master/install.sh | sudo bash`
+```
+curl https://raw.githubusercontent.com/friendshipCoin/friendshipcoin-core/master/install.sh | sudo bash
+```
 
 ## Run friendshipcoind
 
 `friendshipcoind`
 
-Generate address to receive masternode collateral
+Check for peers with:
+
+```
+friendshipcoind getpeerinfo
+```
+The port is 58008 in case you need to bind it, which varies by vps provider.
+
+## Generate address to receive masternode collateral
 
 `friendshipcoind getaccountaddress 0`
 
@@ -81,9 +89,10 @@ MN01 54.134.163.173:58008 88kPFWmNAdNTcXuHRRWDCUXGEnQkwZvddsrDAANWtz662nCAotr 60
 It should all be one line, and masternode alias can be whatever you want.
 
 ## Restart the daemon
-
-`friendshipcoind stop`  
-`friendshipcoind`
+```
+friendshipcoind stop
+friendshipcoind
+```
 
 ## Logging out
 
