@@ -16,31 +16,23 @@ su - masternode
 ## Download and configure
 ```
 wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.0.9/friendshipcoin-0.0.9-linux.tar.gz
-
 tar -zxvf friendshipcoin-0.0.9-linux.tar.gz
-
 cd dist
-
 chmod +x dependencies.sh && sudo ./dependencies.sh
-
 sudo cp -a friendshipcoind /usr/local/bin/
-
 sudo chmod 755 /usr/local/bin/friendshipcoind
 ```
 
 ## Run friendshipcoind
 
-```
-friendshipcoind
-```
+```friendshipcoind```
 
 You should see 'FriendshipCoin server started', now press enter to return to the shell.
 
 Wait for your wallet to sync with latest block on explorer: 
 
-```
-friendshipcoind getinfo
-```
+```friendshipcoind getinfo```
+
 "blocks" line should match latest block on https://explore.friendshipcoin.com
 
 ## Generate address for the masternode
@@ -48,9 +40,9 @@ friendshipcoind getinfo
 ```friendshipcoind getaccountaddress 0```
 
 Send masternode collateral to the resulting address (exactly 14466 FSC)
-```
-friendshipcoind sendtoaddress ADDRESS 14466
-```
+
+```friendshipcoind sendtoaddress ADDRESS 14466```
+
 Wait for 1 confirmation, generate masternode private key and save the output
 
 ```friendshipcoind masternode genkey```
@@ -64,9 +56,8 @@ Here is an example:
 ```{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0"}```
 
 ## Stop friendshipcoind
-```
-friendshipcoind stop
-```
+
+```friendshipcoind stop```
 
 ## Edit friendshipcoin.conf with your masternode information
 ```
@@ -94,14 +85,13 @@ MN01 54.134.163.173:58008 88kPFWmNAdNTcXuHRRWDCUXGEnQkwZvddsrDAANWtz662nCAotr 60
 It should all be one line, and masternode alias can be whatever you want.
 
 ## Restart the daemon and launch masternode
-```
-friendshipcoind
-friendshipcoind masternode start
-```
+```friendshipcoind
+friendshipcoind masternode start```
+
 ## Verify the masternode is enabled
-```
-friendshipcoind masternode status
-```
+
+```friendshipcoind masternode status```
+
 Status line should read 1.
 
 ## Securing your VPS (Optional but recommended)
