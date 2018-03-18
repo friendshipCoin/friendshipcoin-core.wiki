@@ -85,8 +85,10 @@ MN01 54.134.163.173:58008 88kPFWmNAdNTcXuHRRWDCUXGEnQkwZvddsrDAANWtz662nCAotr 60
 It should all be one line, and masternode alias can be whatever you want.
 
 ## Restart the daemon and launch masternode
-```friendshipcoind
-friendshipcoind masternode start```
+```
+friendshipcoind
+friendshipcoind masternode start
+```
 
 ## Verify the masternode is enabled
 
