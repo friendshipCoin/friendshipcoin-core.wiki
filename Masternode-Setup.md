@@ -71,7 +71,7 @@ masternodeprivkey=<your masternode private key>
 ```
 nano masternode.conf
 # use this format:  
-<masternode alias> <masternode IP:masternode port> <masternode private key> <masternode transaction> <MN transaction
+<masternode alias> <masternode IP>:58008 <masternode private key> <masternode transaction> <MN transaction
 index>
 ```
 
