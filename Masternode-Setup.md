@@ -47,9 +47,7 @@ Send masternode collateral to the resulting address (exactly 14466 FSC)
 ```
 friendshipcoind sendtoaddress ADDRESS 14466
 ```
-After 15 confirmations,
-
-Generate masternode private key and save the output
+Wait for 1 confirmation, generate masternode private key and save the output
 
 `friendshipcoind masternode genkey`
 
