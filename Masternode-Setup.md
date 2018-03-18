@@ -102,5 +102,17 @@ friendshipcoind masternode status
 ```
 Status line should read 1.
 
+## Securing your VPS (Optional but recommended)
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install ufw
+sudo ufw allow ssh
+sudo ufw limit ssh/tcp
+sudo ufw allow 58008/tcp
+sudo ufw allow 58009/tcp
+sudo ufw default allow outgoing
+sudo ufw enable
+```
 
 Thanks to david987 and Lobin!
