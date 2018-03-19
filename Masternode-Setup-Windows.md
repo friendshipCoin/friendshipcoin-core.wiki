@@ -6,7 +6,7 @@ Download the latest friendshipcoin daemon for windows:
 
 [Friendshipcoin Github Downloads](https://github.com/friendshipCoin/friendshipcoin-core/releases "Frienshipcoin")
 
-Extract the archive and note the path such as
+Extract the archive and note the path such as:
 
 ```C:\Users\yourname\Downloads\friendshipcoin-0.0.9-win64\```
 
