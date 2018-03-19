@@ -4,4 +4,5 @@ Here you can find helpful guides to getting around Linux and Windows console/com
 
 You can get community help on FriendshipCoin [discord](https://discord.gg/FfVUSTu "discord").
 
+![friendly](http://friendshipcoin.com/assets/img/slider/slider-left-img.png)
 
