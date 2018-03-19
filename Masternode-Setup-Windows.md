@@ -16,9 +16,9 @@ You may wish to extract to somewhere like `C:\masternode` and work from there.
 
 Open a Command Prompt ```win+r cmd``` and run ```install.bat``` which installs the needed files to ```%APPDATA%\Roaming\friendshipcoin\```.
 
-Run friendshipcoind.exe to start the daemon. Allow friendshipcoind.exe through the firewall at the prompt.
+Run friendshipcoind.exe to start the daemon. Allow ```friendshipcoind.exe``` through the firewall at the prompt.
 
-In a new Command Prompt window, navigate to your friendshipcoind.exe location and run `friendshipcoind.exe getinfo` and check the blocks against the FriendshipCoin [explorer](https://explore.friendshipcoin.com).
+In a new Command Prompt window, navigate to your ```friendshipcoind.exe``` location and run `friendshipcoind.exe getinfo` and check the blocks against the FriendshipCoin [explorer](https://explore.friendshipcoin.com).
 
 ## Generate a new address
 
