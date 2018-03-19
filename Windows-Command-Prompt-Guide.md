@@ -38,7 +38,7 @@ Now you can use friendshipcoind.exe to give commands to the already running daem
 
 Type `friendshipcoind.exe getinfo` and check the block matches the explorer [here](https://explore.friendshipcoin.com).
 
-Type `friendshipcoind.exe getaccountaddress 0` to generate a new address for account 0. If you like you can replace 0 with a name you prefer.
+Type `friendshipcoind.exe getnewaddress 0` to generate a new address for account 0. If you like you can replace 0 with a name you prefer.
 
 You can use this [guide](https://github.com/friendshipCoin/friendshipcoin-core/wiki/Friendshipcoin-Daemon-Help) for more commands. 
 
