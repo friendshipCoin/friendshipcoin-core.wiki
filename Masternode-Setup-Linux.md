@@ -21,6 +21,7 @@ cd dist
 chmod +x dependencies.sh && sudo ./dependencies.sh
 sudo cp -a friendshipcoind /usr/local/bin/
 sudo chmod 755 /usr/local/bin/friendshipcoind
+sudo chown -R masternode:masternode ~/.friendshipcoin
 ```
 
 ## Run friendshipcoind
