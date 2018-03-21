@@ -28,7 +28,7 @@ sudo chown -R masternode:masternode ~/.friendshipcoin
 
 ```friendshipcoind```
 
-You should see 'FriendshipCoin server started', now press enter to return to the shell.
+You should see 'FriendshipCoin server starting', now press enter to return to the shell.
 
 Wait for your wallet to sync with latest block on explorer: 
 
