@@ -104,7 +104,7 @@ friendshipcoind
 
 Run the FriendshipCoin wallet
 
-###Start the masternode
+### Start the masternode
 
 Help -> Debug Window
 
