@@ -63,7 +63,8 @@ Close the wallet
 
 ## Edit friendshipcoin.conf with your masternode information
 
-Go to C:\Users\\<your username>\\.friendshipcoin
+Go to 
+`C:\Users\<your username>\.friendshipcoin`
 
 Create masternode.conf with Notepad
 
