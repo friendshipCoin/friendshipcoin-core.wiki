@@ -45,12 +45,13 @@ If sending from an exchange such as Graviex, send 14467 coins from the exchange 
 
 Wait for 1 confirmation, you can see this in the Transactions tab.
 
-Generate the masternode private key and save the output
+### Generate the masternode private key and save the output
 
 Help -> 'Debug Window'
+
 ```masternode genkey```
 
-Get masternode transaction and index and save the output
+### Get masternode transaction and index and save the output
 
 ```masternode outputs```
 
@@ -58,14 +59,15 @@ Here is an example:
 
 ```{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0"}```
 
-### Close the wallet
+Close the wallet
 
 ## Edit friendshipcoin.conf with your masternode information
 
-Go to C:\Users\<your username>\.friendshipcoin
+Go to C:\Users\\<your username>\\.friendshipcoin
 
 Create masternode.conf with Notepad
-Add these lines:
+
+Add this line:
 ``` 
 <masternode alias> <masternode IP>:58008 <masternode private key> <masternode transaction> <MN transaction
 index>
@@ -87,7 +89,7 @@ friendshipcoind stop
 ```
 Edit friendship.conf 
 ```
-nano .friendshipcoin/friendshipcoin.conf
+nano ~/.friendshipcoin/friendshipcoin.conf
 # add these lines:  
 masternode=1
 masternodeprivkey=<your masternode private key>
@@ -99,9 +101,13 @@ friendshipcoind
 ```
 
 ## From **Windows** enable the masternode
-Start the FriendshipCoin wallet
-Star the masternode
+
+Run the FriendshipCoin wallet
+
+###Start the masternode
+
 Help -> Debug Window
+
 ```masternode start-many```
 You should see the following output
 ```
