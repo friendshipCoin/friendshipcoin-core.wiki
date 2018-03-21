@@ -83,7 +83,7 @@ It should all be one line, and masternode alias can be whatever you want.
 
 Save and close.
 
-## Configure the masternode on **Linux** VPS
+## From Linux VPS configure the masternode
 Stop the friendshipcoin wallet
 ```
 friendshipcoind stop
