@@ -1,6 +1,4 @@
-# Setting up a FriendshipCoin Masternode on Ubuntu 16.04
-
-This guide will walk you through setting up a Friendship Coin masternode with a non-root user account.
+# Setting up a FriendshipCoin Masternode on Ubuntu 16.04 with Windows Cold Wallet
 
 ## Login to your VPS as `root`
 
