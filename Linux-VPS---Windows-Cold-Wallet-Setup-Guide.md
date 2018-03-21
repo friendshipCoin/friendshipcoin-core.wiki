@@ -109,7 +109,9 @@ Run the FriendshipCoin wallet
 Help -> Debug Window
 
 ```masternode start-many```
+
 You should see the following output
+
 ```
 Command: masternode start-many
  {
