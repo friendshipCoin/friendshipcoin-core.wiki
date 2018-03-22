@@ -135,6 +135,8 @@ You are set!
 
 You can set up more masternodes and keep all the collateral in one windows wallet. All you need to do is follow the guide again on a new VPS. In the masternode.conf file, just add an additional line for the new masternode.
 
+Please note that currently, the windows wallet does NOT lock masternode collateral - the team is working on a fix. This means that if you try to send 14466 coins for a new masternode, it might break your previous one. As a workaround, you should send 14466 coins from another wallet to your windows wallet. 
+
 ## Securing your VPS (Optional but recommended)
 ```
 sudo apt-get update
