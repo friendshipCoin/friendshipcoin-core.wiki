@@ -148,3 +148,15 @@ sudo ufw default allow outgoing
 sudo ufw enable
 ```
 
+# FAQ
+Q: My VPS masternode status shows `notCapableReason" : "Could not find suitable coins!`, what do I do?
+A: Nothing, this is expected behavior when running a Linux VPS and Windows Cold Wallet.
+
+Q: My Windows wallet masternode status shows `"service": "[::]:0", "status": 0,`, what do I do?
+A: Nothing, this is also expected behavior.
+
+Q: How do I know my masternode is actually working?
+A: Look for your transaction id in `masternode list` - if it's there and labled 'ENABLED' you are set. If it's not there, wait up to 8 hours for the list to update. 
+
+Q: All my masternode rewards are displayed as GENERATE 0 in windows wallet, what do I do?
+A: This is a display bug the team is working on resolving.
