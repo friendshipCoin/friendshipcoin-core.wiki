@@ -131,6 +131,10 @@ Use the command masternode list and find your masternode with the transaction ID
 
 You are set!
 
+## Setting up additional masternodes on the same wallet instance
+
+You can set up more masternodes and keep all the collateral in one windows wallet. All you need to do is follow the guide again on a new VPS. In the masternode.conf file, just add an additional line for the new masternode.
+
 ## Securing your VPS (Optional but recommended)
 ```
 sudo apt-get update
