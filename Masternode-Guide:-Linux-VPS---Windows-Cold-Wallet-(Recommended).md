@@ -61,7 +61,7 @@ Here is an example:
 
 Close the wallet
 
-## Edit friendshipcoin.conf with your masternode information
+## Edit masternode.conf with your masternode information
 
 Go to 
 `C:\Users\<your username>\.friendshipcoin`
