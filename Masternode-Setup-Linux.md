@@ -60,8 +60,7 @@ Here is an example:
 
 ## Edit friendshipcoin.conf with your masternode information
 ```
-cd ~
-nano .friendshipcoin/friendshipcoin.conf
+nano ~/.friendshipcoin/friendshipcoin.conf
 # add these lines:  
 masternode=1
 masternodeprivkey=<your masternode private key>
@@ -70,7 +69,7 @@ masternodeprivkey=<your masternode private key>
 
 ## In the same directory create masternode.conf, needed for hot/cold wallet:
 ```
-nano masternode.conf
+nano ~/.friendshipcoin/masternode.conf
 # use this format:  
 <masternode alias> <masternode IP>:58008 <masternode private key> <masternode transaction> <MN transaction
 index>
