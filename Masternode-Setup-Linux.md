@@ -13,42 +13,47 @@ adduser masternode
 gpasswd -a masternode sudo
 su - masternode
 ```
+
+_If you are upgrading your masternode from an older version of FriendshipCoin make sure you stop the current running daemon_ `friendshipcoind stop`
+
 ## Download and configure
 ```
-wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.0.9/friendshipcoin-0.0.9-linux.tar.gz
-tar -zxvf friendshipcoin-0.0.9-linux.tar.gz
-cd dist
+wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.1.0/friendshipcoin-0.1.0-ubuntu.tar.gz
+tar -zxvf friendshipcoin-0.1.0-ubuntu.tar.gz
+cd friendshipcoin-0.1.0
 chmod +x dependencies.sh && sudo ./dependencies.sh
 sudo cp -a friendshipcoind /usr/local/bin/
+sudo cp -a friendshipcoin-cli /usr/local/bin
 sudo chmod 755 /usr/local/bin/friendshipcoind
+sudo chmod 755 /usr/local/bin/friendshipcoin-cli
 sudo chown -R masternode:masternode ~/.friendshipcoin
 ```
 
 ## Run friendshipcoind
 
-```friendshipcoind```
+```friendshipcoin-cli```
 
 You should see 'FriendshipCoin server starting', now press enter to return to the shell.
 
 Wait for your wallet to sync with latest block on explorer: 
 
-```friendshipcoind getinfo```
+```friendshipcoin-cli getinfo```
 
 "blocks" line should match latest block on https://explore.friendshipcoin.com
 
 ## Generate address for the masternode
 
-```friendshipcoind getaccountaddress 0```
+```friendshipcoin-cli getaccountaddress 0```
 
 Send masternode collateral to the resulting address (exactly 14466 FSC)
 
 Wait for 1 confirmation, generate masternode private key and save the output
 
-```friendshipcoind masternode genkey```
+```friendshipcoin-cli masternode genkey```
 
 Get masternode transaction and index and save the output
 
-```friendshipcoind masternode outputs```
+```friendshipcoin-cli masternode outputs```
 
 Here is an example:
 
@@ -56,7 +61,7 @@ Here is an example:
 
 ## Stop friendshipcoind
 
-```friendshipcoind stop```
+```friendshipcoin-cli stop```
 
 ## Edit friendshipcoin.conf with your masternode information
 ```
@@ -85,7 +90,7 @@ It should all be one line, and masternode alias can be whatever you want.
 ## Restart the daemon and launch masternode
 ```
 friendshipcoind
-friendshipcoind masternode start
+friendshipcoin-cli masternode start
 ```
 
 ## Verify the masternode is enabled
