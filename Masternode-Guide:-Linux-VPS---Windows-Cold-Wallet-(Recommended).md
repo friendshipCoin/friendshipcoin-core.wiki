@@ -12,7 +12,7 @@ gpasswd -a masternode sudo
 su - masternode
 ```
 
-_If you are upgrading your masternode from an older version of FriendshipCoin make sure you stop the current running daemon `friendshipcoind stop`_
+_If you are upgrading your masternode from an older version of FriendshipCoin make sure you stop the current running daemon_ `friendshipcoind stop`
 
 ## Download and configure
 ```
