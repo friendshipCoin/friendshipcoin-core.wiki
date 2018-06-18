@@ -38,6 +38,18 @@ sudo chmod 755 /usr/local/bin/friendshipcoin-cli
 
 ### Restart the node
 
+On your VPS, start the new Daemon
+
+```
+friendshipcoind
+```
+
+Confirm that it's running using
+
+```
+friendshipcoin-cli getinfo
+```
+
 On your cold wallet, restart the node you upgraded
 
 ```
