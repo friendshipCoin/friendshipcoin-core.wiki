@@ -7,22 +7,22 @@ Leave the daemon running and open a new console tab in Linux or command window i
 
 _For help running any command use_ `friendshipcoind help <command>` _which gives verbose information._
 
-`friendshipcoind getnewaddress name` generates a new address and give it a name.
+`friendshipcoin-cli getnewaddress name` generates a new address and give it a name.
 
-`friendshipcoind getaddressesbyaccount name` when you forget it.
+`friendshipcoin-cli getaddressesbyaccount name` when you forget it.
 
 **Encrypting your wallet is a good idea:**
-`friendshipcoind encryptwallet passphrase` encrypts wallet and stops the daemon. Restart daemon and unlock with:
+`friendshipcoin-cli encryptwallet passphrase` encrypts wallet and stops the daemon. Restart daemon and unlock with:
 
-`friendshipcoind walletpassphrase passphrase timeout` In seconds (60, 120, 99999). 0 for indefinite. 
+`friendshipcoin-cli walletpassphrase passphrase timeout` In seconds (60, 120, 99999). 0 for indefinite. 
 
-`friendshipcoind getinfo` to check balance.
+`friendshipcoin-cli getinfo` to check balance.
 
-`friendshipcoind getstakinginfo` to check staking is working and difficulty.
+`friendshipcoin-cli getstakinginfo` to check staking is working and difficulty.
 
-`friendshipcoind sendtoaddress address amount` 
+`friendshipcoin-cli sendtoaddress address amount` 
 
-`friendshipcoind listtransactions` Shows a recent history.
+`friendshipcoin-cli listtransactions` Shows a recent history.
 
 ## friendshipcoind help output:
 addmultisigaddress nrequired ["key",...] ( "account" )
