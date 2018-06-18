@@ -13,12 +13,14 @@ su - masternode
 ```
 ## Download and configure
 ```
-wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.0.9/friendshipcoin-0.0.9-linux.tar.gz
-tar -zxvf friendshipcoin-0.0.9-linux.tar.gz
-cd dist
+wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.1.0/friendshipcoin-0.1.0-ubuntu.tar.gz
+tar -zxvf friendshipcoin-0.1.0-ubuntu.tar.gz
+cd friendshipcoin-0.1.0
 chmod +x dependencies.sh && sudo ./dependencies.sh
 sudo cp -a friendshipcoind /usr/local/bin/
+sudo cp -a friendshipcoin-cli /usr/local/bin
 sudo chmod 755 /usr/local/bin/friendshipcoind
+sudo chmod 755 /usr/local/bin/friendshipcoin-cli
 sudo chown -R masternode:masternode ~/.friendshipcoin
 ```
 
@@ -30,7 +32,7 @@ You should see 'FriendshipCoin server starting', now press enter to return to th
 
 Wait for your wallet to sync with latest block on explorer: 
 
-```friendshipcoind getinfo```
+```friendshipcoin-cli getinfo```
 
 "blocks" line should match latest block on https://explore.friendshipcoin.com
 
@@ -86,7 +88,7 @@ Save and close.
 ## From Linux VPS configure the masternode
 Stop the friendshipcoin wallet
 ```
-friendshipcoind stop
+friendshipcoin-cli stop
 ```
 Edit friendship.conf 
 ```
@@ -98,7 +100,7 @@ masternodeprivkey=<your masternode private key>
 ```
 Start friendshipcoin
 ```
-friendshipcoind
+friendshipcoin-cli
 ```
 
 ## From **Windows** enable the masternode
