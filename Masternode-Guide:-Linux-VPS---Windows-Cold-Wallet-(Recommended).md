@@ -11,6 +11,9 @@ adduser masternode
 gpasswd -a masternode sudo
 su - masternode
 ```
+
+_If you are upgrading your masternode from an older version of FriendshipCoin make sure you stop the current running daemon `friendshipcoind stop`_
+
 ## Download and configure
 ```
 wget https://github.com/friendshipCoin/friendshipcoin-core/releases/download/0.1.0/friendshipcoin-0.1.0-ubuntu.tar.gz
