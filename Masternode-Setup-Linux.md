@@ -31,7 +31,7 @@ sudo chown -R masternode:masternode ~/.friendshipcoin
 
 ## Run friendshipcoind
 
-```friendshipcoin-cli```
+```friendshipcoind```
 
 You should see 'FriendshipCoin server starting', now press enter to return to the shell.
 
