@@ -62,6 +62,8 @@ Or, if you've upgraded multiple
 friendshipcoin-cli masternode start-all
 ```
 
+### Verify that its working
+
 Then check your masternodes on the VPS using
 
 ```
