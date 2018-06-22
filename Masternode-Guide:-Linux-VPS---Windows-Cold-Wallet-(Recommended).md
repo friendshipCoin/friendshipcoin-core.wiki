@@ -103,7 +103,7 @@ masternodeprivkey=<your masternode private key>
 ```
 Start friendshipcoin
 ```
-friendshipcoin-cli
+friendshipcoind
 ```
 
 ## From **Windows** enable the masternode
